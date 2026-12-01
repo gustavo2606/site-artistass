@@ -1,0 +1,87 @@
+
+/* Reset geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0b0b0f, #191027, #0b0b0f);
+    font-family: 'Arial', sans-serif;
+    color: white;
+    min-height: 100vh;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    font-size: 45px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+    color: #fff;
+    text-shadow: 0 0 15px #a020f0;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #a020f0;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* Nomes dos artistas */
+h2 {
+    font-size: 23px;
+    margin: 20px 0;
+    color: #e4c5ff;
+    transition: 0.3s;
+}
+
+/* Links */
+a {
+    display: inline-block;
+    text-decoration: none;
+    margin: 10px 25px 35px;
+}
+
+/* Imagens dos artistas */
+a img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #8a2be2;
+    box-shadow: 0 0 15px #8a2be2;
+    transition: 0.4s ease;
+}
+
+/* Efeito ao passar o mouse */
+a:hover img {
+    transform: scale(1.08);
+    border-color: #d580ff;
+    box-shadow: 0 0 25px #c000ff,
+                0 0 50px #8a2be2;
+}
+
+h2:hover {
+    color: #c77dff;
+    transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    a img {
+        width: 200px;
+        height: 200px;
+    }
+}

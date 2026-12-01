@@ -1,0 +1,55 @@
+
+/* Seção de conquistas e músicas */
+h2 {
+    color: #c77dff;
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #8a2be2;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+    text-align: left;
+}
+
+/* Itens da lista */
+ul li {
+    background: linear-gradient(135deg, #21152e, #301447);
+    color: #f1e5ff;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    border-left: 5px solid #a020f0;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+ul li:hover {
+    transform: translateX(10px);
+    background: linear-gradient(135deg, #381858, #572080);
+    border-left-color: #d580ff;
+    box-shadow: 0 0 15px rgba(160, 32, 240, 0.5);
+    color: white;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    h2 {
+        font-size: 21px;
+    }
+
+    ul li {
+        font-size: 14px;
+        padding: 15px;
+    }
+}

@@ -85,3 +85,39 @@ h2:hover {
         height: 200px;
     }
 }
+
+/* Botão de voltar */
+.btn-voltar {
+    display: inline-block;
+    background: linear-gradient(135deg, #21152e, #301447);
+    color: #f1e5ff;
+    text-decoration: none;
+    padding: 14px 24px;
+    margin: 20px 0;
+    border-left: 5px solid #a020f0;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.btn-voltar:hover {
+    transform: translateX(-8px); /* Desliza para a esquerda indicando "voltar" */
+    background: linear-gradient(135deg, #381858, #572080);
+    border-left-color: #d580ff;
+    box-shadow: 0 0 15px rgba(160, 32, 240, 0.5);
+    color: white;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .btn-voltar {
+        font-size: 14px;
+        padding: 12px 18px;
+    }
+}
